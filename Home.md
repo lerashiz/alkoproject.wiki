@@ -11,6 +11,6 @@
 
 1.Создан [репозиторий](https://github.com/lerashiz/alkoproject) - Закирьянов
 
-2.Создан сайт-визитка - Закирьянов
+2.Создан [сайт-визитка](https://github.com/lerashiz/alkoproject/wiki) - Закирьянов
 
 07.02.2023 - 13.02.2023
