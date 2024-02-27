@@ -6,6 +6,7 @@
 
 [Никитин](https://vk.com/kobll) - документовед, руководитель проекта, разработчик, тестировщик
 ## Документация
+![UseCase](https://viewer.diagrams.net/usecasealkoproject)
 ## Ход работы
 31.01.2023 - 06.02.2023
 
